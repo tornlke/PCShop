@@ -1,0 +1,38 @@
+@media (hover: hover) {
+  .hover-dropdown:hover > .dropdown-menu {
+    display: block;
+  }
+}
+.cat-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 85px;
+  border: 1px solid #e5e5e5;
+  color: #444;
+  text-decoration: none;
+}
+
+.cat-box i {
+  font-size: 1.6rem;
+}
+
+.cat-box:hover {
+  border-color: #ff5252;
+  color: #ff5252;
+}
+
+.container {
+  max-width: 1170px;
+}
+
+#mainSlider img {
+  height: 420px;
+  object-fit: cover;
+}
+
+.product-img {
+  max-height: 300px;
+  object-fit: contain;
+}
