@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "name": "MSI Radeon RX 570 Armor",
+    "price": "$340.00 – $420.00",
+    "priceMin": 340,
+    "priceMax": 420,
+    "category": "Video card",
+    "color": "black",
+    "rating": 2,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/12405652-600x600.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Intel Core i5-6400",
+    "price": "$450.00",
+    "priceMin": 450,
+    "priceMax": 450,
+    "category": "CPU",
+    "color": "blue",
+    "rating": 2,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/10755957-600x600.png"
+  },
+  {
+    "id": 3,
+    "name": "SilverStone case",
+    "price": "$200.00",
+    "priceMin": 200,
+    "priceMax": 200,
+    "category": "Computer case",
+    "color": "black",
+    "rating": 2,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/11413138-600x600.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Intel Core i3-8100",
+    "price": "$600.00 – $676.00",
+    "priceMin": 600,
+    "priceMax": 676,
+    "category": "CPU",
+    "color": "blue",
+    "rating": 2,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/13286392-600x600.jpg"
+  },
+  {
+    "id": 5,
+    "name": "MSI H310M Gaming Plus",
+    "price": "$369.00",
+    "priceMin": 369,
+    "priceMax": 369,
+    "category": "Motherboard",
+    "color": "black",
+    "rating": 3,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/12428835.png"
+  },
+  {
+    "id": 6,
+    "name": "Corsair CX Series 750W",
+    "price": "$99.00",
+    "priceMin": 99,
+    "priceMax": 99,
+    "category": "Power supply",
+    "color": "black",
+    "rating": 4,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/12408538_3-600x600.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Seagate BarraCuda 2TB",
+    "price": "$136.00",
+    "priceMin": 136,
+    "priceMax": 136,
+    "category": "HDD",
+    "color": "black",
+    "rating": 4,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/11509500-600x600.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Corsair Carbide Series SPEC-04",
+    "price": "$212.00 – $221.00",
+    "priceMin": 212,
+    "priceMax": 221,
+    "category": "Computer case",
+    "color": "red",
+    "rating": 5,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/12395337-600x600.png"
+  },
+  {
+    "id": 9,
+    "name": "EVGA GTX 1070 SC Gaming",
+    "price": "$541.00",
+    "priceMin": 541,
+    "priceMax": 541,
+    "category": "Video card",
+    "color": "black",
+    "rating": 4,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/11616553-600x600.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Gigabyte Intel Z370 Gaming",
+    "price": "$343.00 – $376.00",
+    "priceMin": 343,
+    "priceMax": 376,
+    "category": "Motherboard",
+    "color": "black",
+    "rating": 3,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/11986381_1-600x600.jpg"
+  },
+  {
+    "id": 11,
+    "name": "ZOTAC GeForce GTX 1070 Ti",
+    "price": "$298.00",
+    "priceMin": 298,
+    "priceMax": 298,
+    "category": "Video card",
+    "color": "black",
+    "rating": 4,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/11795983_1.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Patriot Viper Elite 16GB",
+    "price": "$89.00",
+    "priceMin": 89,
+    "priceMax": 89,
+    "category": "RAM",
+    "color": "black",
+    "rating": 4,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/12630353.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Corsair Vengeance 16GB",
+    "price": "$59.00",
+    "priceMin": 59,
+    "priceMax": 59,
+    "category": "RAM",
+    "color": "black",
+    "rating": 5,
+    "image": "https://ld-wp73.template-help.com/woocommerce/prod_21514/v2/wp-content/uploads/2019/05/10398618.jpg"
+  }
+]

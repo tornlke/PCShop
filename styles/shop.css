@@ -1,0 +1,66 @@
+.filter-group {
+  padding-bottom: 22px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #eee;
+}
+
+.filter-group:last-child {
+  border-bottom: none;
+}
+
+.filter-title {
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.filter-note {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.filter-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.filter-check input {
+  width: 16px;
+  height: 16px;
+  accent-color: #ff5252;
+  cursor: pointer;
+}
+
+.active-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-height: 40px;
+  margin-bottom: 20px;
+}
+
+.active-label {
+  font-size: 1.1rem;
+  color: #aaa;
+}
+
+.filter-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e5e5e5;
+  padding: 8px 12px;
+  font-size: 0.75rem;
+  color: #444;
+  cursor: pointer;
+}
+
+.filter-tag:hover {
+  border-color: #ff5252;
+  color: #ff5252;
+}
